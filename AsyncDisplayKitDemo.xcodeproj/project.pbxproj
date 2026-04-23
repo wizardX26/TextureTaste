@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6662BBC9C165B4D42414C2EE /* Pods_AsyncDisplayKitDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 910E7FAAEA95D059DFA75FB3 /* Pods_AsyncDisplayKitDemo.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		8269F1F9855D91E1919C8E98 /* Pods-AsyncDisplayKitDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AsyncDisplayKitDemo.debug.xcconfig"; path = "Target Support Files/Pods-AsyncDisplayKitDemo/Pods-AsyncDisplayKitDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		910E7FAAEA95D059DFA75FB3 /* Pods_AsyncDisplayKitDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AsyncDisplayKitDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0B73A092F9A6FAB004DDF71 /* AsyncDisplayKitDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AsyncDisplayKitDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCE04171808538603CBC1CAA /* Pods-AsyncDisplayKitDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AsyncDisplayKitDemo.release.xcconfig"; path = "Target Support Files/Pods-AsyncDisplayKitDemo/Pods-AsyncDisplayKitDemo.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,17 +43,37 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6662BBC9C165B4D42414C2EE /* Pods_AsyncDisplayKitDemo.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		6B38180862613F4AA5EC4037 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				910E7FAAEA95D059DFA75FB3 /* Pods_AsyncDisplayKitDemo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		97C84BD68170BC09E9E46B9E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				8269F1F9855D91E1919C8E98 /* Pods-AsyncDisplayKitDemo.debug.xcconfig */,
+				DCE04171808538603CBC1CAA /* Pods-AsyncDisplayKitDemo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		D0B73A002F9A6FAB004DDF71 = {
 			isa = PBXGroup;
 			children = (
 				D0B73A0B2F9A6FAB004DDF71 /* AsyncDisplayKitDemo */,
 				D0B73A0A2F9A6FAB004DDF71 /* Products */,
+				97C84BD68170BC09E9E46B9E /* Pods */,
+				6B38180862613F4AA5EC4037 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -65,9 +92,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D0B73A1C2F9A6FAC004DDF71 /* Build configuration list for PBXNativeTarget "AsyncDisplayKitDemo" */;
 			buildPhases = (
+				0DF4D08EABD256E708E3993B /* [CP] Check Pods Manifest.lock */,
 				D0B73A052F9A6FAB004DDF71 /* Sources */,
 				D0B73A062F9A6FAB004DDF71 /* Frameworks */,
 				D0B73A072F9A6FAB004DDF71 /* Resources */,
+				BFF6C3AC7B307669AD79FB87 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -77,8 +106,6 @@
 				D0B73A0B2F9A6FAB004DDF71 /* AsyncDisplayKitDemo */,
 			);
 			name = AsyncDisplayKitDemo;
-			packageProductDependencies = (
-			);
 			productName = AsyncDisplayKitDemo;
 			productReference = D0B73A092F9A6FAB004DDF71 /* AsyncDisplayKitDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -127,6 +154,48 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		0DF4D08EABD256E708E3993B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AsyncDisplayKitDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BFF6C3AC7B307669AD79FB87 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AsyncDisplayKitDemo/Pods-AsyncDisplayKitDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AsyncDisplayKitDemo/Pods-AsyncDisplayKitDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AsyncDisplayKitDemo/Pods-AsyncDisplayKitDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		D0B73A052F9A6FAB004DDF71 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -140,17 +209,19 @@
 /* Begin XCBuildConfiguration section */
 		D0B73A1D2F9A6FAC004DDF71 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8269F1F9855D91E1919C8E98 /* Pods-AsyncDisplayKitDemo.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
 				DEVELOPMENT_TEAM = 48S84T7Z5G;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = AsyncDisplayKitDemo/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -161,6 +232,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = co.wizard.architect.AsyncDisplayKitDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = AsyncDisplayKitDemo/AsyncDisplayKit.h;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -168,17 +240,19 @@
 		};
 		D0B73A1E2F9A6FAC004DDF71 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DCE04171808538603CBC1CAA /* Pods-AsyncDisplayKitDemo.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
 				DEVELOPMENT_TEAM = 48S84T7Z5G;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = AsyncDisplayKitDemo/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -189,6 +263,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = co.wizard.architect.AsyncDisplayKitDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = AsyncDisplayKitDemo/AsyncDisplayKit.h;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
