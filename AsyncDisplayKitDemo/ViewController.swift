@@ -56,6 +56,10 @@ private extension ViewController {
 }
 
 extension ViewController: ASTableDataSource, ASTableDelegate {
+    
+//    func tableNode(_ tableNode: ASTableNode, didSelectRowAt indexPath: IndexPath) {
+//        <#code#>
+//    }
     func tableNode(_ tableNode: ASTableNode, numberOfRowsInSection section: Int) -> Int {
         products.count
     }
@@ -85,6 +89,7 @@ final class ProductCellNode: ASCellNode {
         imageNode.contentMode = .scaleAspectFill
         imageNode.clipsToBounds = true
         imageNode.cornerRadius = 8
+        //self.imageNode.layer.shadowColor = #colorLiteral(red: 0.3333333433, green: 0.3333333433, blue: 0.3333333433, alpha: 1)
         imageNode.placeholderEnabled = true
         imageNode.backgroundColor = .tertiarySystemFill
         imageNode.style.preferredSize = CGSize(width: 64, height: 64)
